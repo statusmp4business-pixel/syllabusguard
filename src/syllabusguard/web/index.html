@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find gaps in your study notes with transparent syllabus coverage checks.">
+  <title>SyllabusGuard · Make your next study session count</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+<header class="shell"><a class="brand" href="/"><span class="mark" aria-hidden="true">S</span> SyllabusGuard <small>v0.1</small></a><span class="local"><i></i> Offline analysis engine</span></header>
+<main class="shell">
+  <section class="intro"><p class="eyebrow">A LITTLE CLARITY BEFORE YOUR NEXT EXAM</p><h1>Know what’s covered.<br><em>Find what’s next.</em></h1><p class="lede">Compare your notes with your syllabus. See the evidence, spot missing topics, and build a more focused study plan.</p><div class="languages">English <span>·</span> മലയാളം <span>·</span> हिन्दी <small>Topic matching with a curated glossary</small></div></section>
+  <div class="workspace">
+  <section class="card input-card" aria-labelledby="check-title">
+    <div class="section-heading"><h2 id="check-title">Your study check</h2><button type="button" id="example" class="text-button">Try an example ↗</button></div>
+    <form id="analysis-form">
+      <fieldset class="mode"><legend class="sr-only">Input method</legend><label><input type="radio" name="mode" value="text" checked> Paste text</label><label><input type="radio" name="mode" value="files"> Upload files</label></fieldset>
+      <div id="text-inputs">
+        <label for="topics"><span class="step">1</span> Syllabus topics</label><p class="hint" id="topic-help">One topic per line. Use the names from your syllabus.</p>
+        <textarea id="topics" rows="5" maxlength="20000" aria-describedby="topic-help" placeholder="Photosynthesis&#10;Cell division&#10;Cellular respiration" required></textarea>
+        <label for="material"><span class="step">2</span> Your study notes</label><p class="hint">Paste the material you want to check. Up to 200,000 characters.</p>
+        <textarea id="material" rows="7" maxlength="200000" placeholder="Start with your notes, a chapter, or a revision summary…" required></textarea>
+      </div>
+      <div id="file-inputs" hidden>
+        <label for="syllabus-file"><span class="step">1</span> Syllabus file</label>
+        <p class="hint">JSON topic schema, or one topic per line in PDF, DOCX, Markdown or TXT.</p>
+        <input id="syllabus-file" type="file" accept=".json,.pdf,.docx,.md,.markdown,.txt">
+        <label for="material-file"><span class="step">2</span> Study material</label>
+        <p class="hint">PDF, DOCX, Markdown or TXT · maximum 5 MiB per file · no scanned PDFs.</p>
+        <input id="material-file" type="file" accept=".pdf,.docx,.md,.markdown,.txt">
+      </div>
+      <button id="submit" class="primary" type="submit">Check my coverage <span aria-hidden="true">→</span></button>
+      <p class="privacy">No account. No AI service. The application does not save your uploads.</p>
+      <p id="error" role="alert" hidden></p>
+    </form>
+  </section>
+  <section class="card result-card" aria-labelledby="result-title">
+    <div class="section-heading"><h2 id="result-title">Your coverage map</h2><span class="tag">EVIDENCE FIRST</span></div>
+    <div id="empty"><div class="map-icon" aria-hidden="true">◎</div><h3>A clearer path through your syllabus</h3><p>Add your topics and notes to see what’s covered, what needs a closer look, and where to start next.</p><ol><li><b>Covered</b> — a topic phrase appears in your notes</li><li><b>Partial</b> — related words need your review</li><li><b>Missing</b> — no strong text evidence found</li></ol></div>
+    <div id="results" hidden><div class="score"><strong id="score">0%</strong><div>weighted topic coverage<p id="counts"></p></div></div><progress id="progress" max="100" value="0" aria-label="Weighted topic coverage"></progress><p class="hint">Use the evidence to guide revision. A mention doesn’t demonstrate understanding.</p><div id="topic-results"></div><button id="download" type="button" class="secondary">Download JSON report ↓</button></div>
+    <p id="status" class="sr-only" role="status" aria-live="polite"></p>
+  </section>
+  </div>
+  <aside class="note"><strong>A study companion, not a grade.</strong><p>SyllabusGuard checks text evidence, not factual accuracy or mastery. Cross-language matches use 12 curated concepts and your custom aliases. Reference links suggest further reading; they do not verify claims.</p></aside>
+</main>
+<footer class="shell"><span>Built for curious minds. Open source under Apache 2.0.</span><a href="https://github.com/statusmp4business-pixel/syllabusguard">Explore the project ↗</a></footer>
+</body></html>
