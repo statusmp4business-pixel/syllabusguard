@@ -1,0 +1,13 @@
+{
+  "name": "@syllabusguard/sdk",
+  "version": "0.1.0",
+  "description": "JavaScript client for the SyllabusGuard REST API",
+  "type": "module",
+  "main": "./index.js",
+  "exports": "./index.js",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "engines": {"node": ">=20"},
+  "scripts": {"test": "node --test"},
+  "license": "Apache-2.0",
+  "repository": {"type": "git", "url": "https://github.com/statusmp4business-pixel/syllabusguard.git", "directory": "sdk"}
+}

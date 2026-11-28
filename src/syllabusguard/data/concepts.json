@@ -1,0 +1,14 @@
+{
+  "photosynthesis": ["photosynthesis", "പ്രകാശസംശ്ലേഷണം", "प्रकाश संश्लेषण", "प्रकाशसंश्लेषण"],
+  "cell division": ["cell division", "കോശവിഭജനം", "कोशिका विभाजन"],
+  "respiration": ["cellular respiration", "respiration", "കോശശ്വസനം", "कोशिकीय श्वसन", "श्वसन"],
+  "ecosystem": ["ecosystem", "ecosystems", "ആവാസവ്യവസ്ഥ", "पारितंत्र", "पारिस्थितिकी तंत्र"],
+  "gravity": ["gravity", "gravitation", "ഗുരുത്വാകർഷണം", "गुरुत्वाकर्षण"],
+  "newton's laws": ["newton's laws", "newtons laws", "ന്യൂട്ടന്റെ നിയമങ്ങൾ", "न्यूटन के नियम"],
+  "energy": ["energy", "ഊർജം", "ഊർജ്ജം", "ऊर्जा"],
+  "chemical bonding": ["chemical bonding", "രാസബന്ധനം", "रासायनिक बंधन"],
+  "atomic structure": ["atomic structure", "ആറ്റത്തിന്റെ ഘടന", "परमाणु संरचना"],
+  "derivatives": ["derivatives", "differentiation", "അവകലനം", "अवकलन"],
+  "integration": ["integration", "സമാകലനം", "समाकलन"],
+  "probability": ["probability", "സംഭാവ്യത", "प्रायिकता"]
+}

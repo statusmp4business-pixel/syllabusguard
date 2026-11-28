@@ -1,0 +1,8 @@
+{
+  "title": "Biology · foundations",
+  "topics": [
+    {"id": "cells", "title": "Cell division", "weight": 1},
+    {"id": "photosynthesis", "title": "Photosynthesis", "weight": 2},
+    {"id": "respiration", "title": "Cellular respiration", "prerequisites": ["cells"]}
+  ]
+}
